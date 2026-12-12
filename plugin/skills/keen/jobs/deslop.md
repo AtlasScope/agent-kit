@@ -11,8 +11,8 @@ Before touching code, pick an observable improvement and a countercheck. For exa
 ## Capture a repeatable baseline
 
 - Use the same build conditions, loaded fonts and images, stable representative records, scroll positions and interaction states on both sides. Include a difficult case such as a long translated name, an error with entered values, empty results or a full queue. Use safe local data. Check that the controls respond.
-- Follow the size and input checks in [adapt](adapt.md). Include short and tall at the same width, landscape touch, a split window, a short laptop and a wide desktop. Sweep between them and straddle actual layout changes. Check zoom and text enlargement. On native surfaces use the platform inspector and simulator or device instead of browser scripts.
-- Capture matched first views and full screens. Read [measuring](../references/measuring.md). Run measure and fingerprint, then frame on the decision, action and repeated units you named. Use the same data and selectors after editing. Keep selectors tied to the same meaning through markup changes. Mark anything you cannot observe as unverified.
+- Follow the size and input checks in [adapt](adapt.md). Include a narrow phone, short and tall at the same width, landscape touch, a split window, a short laptop and a wide desktop. Sweep between them and straddle actual layout changes. Check zoom and text enlargement. On native surfaces use the platform inspector and simulator or device instead of browser scripts.
+- Capture matched first views and full screens. Read [measuring](../references/measuring.md). Run measure and fingerprint, then frame on the decision, action and repeated units you named. Count complete units inside the viewport and any scrolling panel, then check the centre and each edge midpoint for obstructions. Repeat by hand if the scripts are unavailable. Keep selectors tied to the same meaning through markup changes. Mark anything you cannot observe as unverified.
 
 ## Make two readings
 
