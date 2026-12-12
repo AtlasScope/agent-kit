@@ -43,3 +43,9 @@ Three more instruments answer questions that reading code cannot. Each file's op
 | `node <skill-dir>/scripts/phone.mjs` | Prints a script for the page. At a phone size, finds what makes a website feel like a website on a phone: blocked zoom, `vh` heights, fields that zoom or raise the wrong keyboard, bars with no room for the notch, scroll that leaks to the page behind, hover that sticks | `adapt`, `audit` |
 
 A colour value, a contrast ratio or a scale that goes into a file comes from `colour.mjs`, never from memory. Models misremember colour arithmetic with confidence.
+
+## What fits together
+
+Run `node <skill-dir>/scripts/frame.mjs 'tbody tr' '#pay'` with one CSS selector per meaningful group. Evaluate the printed expression as above, awaiting its promise. Use a stable view after scrolling settles. Match the unit itself, including any key labels. Missing matches and boxes without area are separate from boxes outside the view.
+
+For each group compare the count of fully contained boxes, the first match's position and visible area fraction, and the typical height of boxes with area. Coordinates are CSS pixels from the viewport. Intersection includes ancestor clipping. A box can still have invisible or truncated content. For fully contained boxes, `hitMisses` lists zero-based match indices and where a pointer would miss the element and its descendants at the centre or just inside an edge midpoint. A fixed bar can cover the last line even when the centre works. Inspect these in the picture and operate the control. Pointer-transparent layers, rounded edges, focus, zoom and keyboards need direct checks. Never infer attention or usability from fit alone.

@@ -1,6 +1,6 @@
 ---
 name: keen
-description: Use only when the user explicitly invokes /keen or $keen. One command for interface design work, written for people who direct the work and judge the result without reading code. It reads what the person wants, chooses how far to go (refine, reinvent, experiment or restrain) and runs one of its 13 jobs, or several in order, such as create, critique, audit, distill or tone. create turns a product idea into an original direction and a built result. Typed alone it shows a short menu. Every job ends in plain English with proof the person can look at. Ordinary design talk must not activate it.
+description: Use only when the user explicitly invokes /keen or $keen. One command for interface design work, written for people who direct the work and judge the result without reading code. It reads what the person wants, chooses how far to go (refine, reinvent, experiment or restrain) and runs one of its 14 jobs, or several in order, such as create, critique, audit, deslop, distill or tone. create turns a product idea into an original direction and a built result. Typed alone it shows a short menu. Every job ends in plain English with proof the person can look at. Ordinary design talk must not activate it.
 disable-model-invocation: true
 metadata:
   short-description: Original design direction and design jobs, with proof
@@ -11,7 +11,7 @@ metadata:
 
 The person types `/keen` and what they want, in their own words. They may not read code. They judge by looking at the screen and by reading what you tell them. Your job is to understand what they are after, decide how ambitious the answer should be, do the work properly, and show them the result in a form they can check with their own eyes.
 
-Keen has 13 jobs. Movement and animation are not among them: that is `/motion`, a separate command in the same kit. If it is not installed, say so.
+Keen has 14 jobs. Movement and animation are not among them: that is `/motion`, a separate command in the same kit. If it is not installed, say so.
 
 ## How Keen works
 
@@ -49,6 +49,7 @@ Jobs marked "report" change nothing. Jobs marked "writes" add or update one proj
 
 | Job | Use it when | Kind | Instructions |
 |---|---|---|---|
+| `deslop` | Refactor a whole existing design that feels generated or sterile across devices, preserving identity and functionality | Edits | [jobs/deslop.md](jobs/deslop.md) |
 | `distill` | There is too much on the screen, the right things sit in the wrong place or order, or it looks unfinished: crowded, busy, nothing stands out, sloppy | Edits | [jobs/distill.md](jobs/distill.md) |
 | `words` | Labels, buttons or messages are unclear | Edits text only | [jobs/words.md](jobs/words.md) |
 
@@ -73,7 +74,7 @@ Read each job's file before running it.
 ## Which path to take
 
 1. **They named a job** (`/keen critique the pricing page`): run it, unless its file says it does not apply here; then rule 8 below. **An old job name still works**: run its successor and say so in one line ("layout is now part of distill; arranging only"). `init` runs `document`; `variants` runs `shape` on the part named; `layout` runs `distill`, arranging only; `bolder` and `quieter` run `tone` in that direction; `polish` runs the finishing passes of `distill`, `type` and `colour`, in that order, with one report. Four moved to other AtlasSkills commands: `onboard` is `/traction activation`, `convert` is `/traction conversion`, `optimize` is `/engineer improve` (a slow screen), `extract` is `/engineer extract` (repeated design values). For those, the person typing the old name is the request: read that command's SKILL.md beside this skill's folder and follow it for that job. If it is not installed, name the command and the kit that has it, and stop.
-2. **Their words point to an outcome** ("this page is too busy" is distill; "the text is too small" is type; "design a landing page for my tide app" is create; "it's crowded and hard to read" is distill then type): say in one line what you will run, in what order, and why, then run it.
+2. **Their words point to an outcome** ("rework this generic app across devices" is deslop; "this page is too busy" is distill; "the text is too small" is type; "design a landing page for my tide app" is create; "it's crowded and hard to read" is distill then type): say in one line what you will run, in what order, and why, then run it.
 3. **They want it better and named the screen** ("make the pricing page better"): open it and form a view first. Pick the job that fixes the biggest problem you saw, say in one line what you chose and why, and run it as in rule 2. If no one problem stands out, run `critique`, which changes nothing.
 4. **`/keen all`**: list every job from the tables above, grouped the same way, one line each, and stop.
 5. **`/keen` alone, or nothing to go on**: show the menu and stop.
@@ -178,6 +179,7 @@ Any job that states a number about the screen gets it from Keen's instruments. A
 | Instrument | What it answers |
 |---|---|
 | `scripts/measure.mjs` | Can everyone use the screen: text contrast, controls too small to press or with no name, the heading outline, sideways scrolling, how many text sizes, colours and corner shapes are in use |
+| `scripts/frame.mjs` | How much of the chosen content and actions fits in the current view, including clipping by scroll containers |
 | `scripts/fingerprint.mjs` | Whose screen is it: type, colour, form and arrangement, and the default choices most generated interfaces share |
 | `scripts/colour.mjs` | Colour arithmetic in the terminal: contrast, the nearest passing colour, even ramps, colour-blind merges, every colour in the source |
 | `scripts/stress.mjs` | What breaks when the screen's text is swapped for worst-case text |

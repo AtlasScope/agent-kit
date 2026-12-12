@@ -24,6 +24,8 @@ Give a product an original look, or find out what is wrong with a screen and fix
 
 ### Change what is on the screen
 
+**/keen deslop** Refactor an existing interface around real work while keeping its character. Edits structure, styling and imagery together. Use for a comprehensive rescue, including screens stripped so bare that people have to guess. For a narrower request stay with the named job.
+
 **/keen distill** Decides what is on a screen and where it sits: takes away what the screen does not need, then arranges what stays so the one thing the screen is for stands out. On a screen whose content is already right, it only rearranges or only tidies the finish.
 
 **/keen words** Rewrites the words on a screen so a person knows what each thing is, what will happen when they press it, and what to do when something goes wrong.
